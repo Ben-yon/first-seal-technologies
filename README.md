@@ -1,2 +1,2 @@
-# first-seal-technologies
-Website for first seal technologies
+# Faith-seal-technologies
+Website for Faith seal technologies
